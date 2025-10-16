@@ -1,0 +1,2 @@
+Some concepts and insigths about C++ while I learn it. 
+    also as a way of self-teaching Git.
